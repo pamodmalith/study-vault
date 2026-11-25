@@ -15,7 +15,7 @@ status: done
 - isELIgnored option is used to disable the evaluation of the expression language (EL).
 - The isELIgnored attribute gives you the ability to disable the evaluation of Expression Language (EL) expressions which has been introduced in JSP 2.0.
 ```java
-<%@ page isElIgnored="" %>
+<%@ page isELIgnored="" %>
 ```
 
 ### errorPage option
@@ -34,7 +34,7 @@ status: done
 ```xml
 <jsp-config>
 	<jsp-property-group>
-		<url-pattern>* jsp</url-pattern>
+		<url-pattern>*.jsp</url-pattern>
 		<scripting-invalid>true</scripting-invalid>
 	</isp-property-group>
 </isp-config>
@@ -49,5 +49,5 @@ status: done
 ## Taglib Directive
 - JSP has a set of standard tags available. JSP also allows you to create new custom tags that look like HTML or XML tags. In this case, you can use taglib directive to use your custom tag in your JSP page.
 ```java
-<%@ taglib uri=http://localhost/mytag/taglib/mytaglib prefix="jsptag" %>
+<%@ taglib uri="http://localhost/mytag/taglib/mytaglib" prefix="jsptag" %>
 ```

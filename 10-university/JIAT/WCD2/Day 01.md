@@ -61,7 +61,7 @@ getAttributeNamesInScope(int scope)
 
 To find attribute name in all scopes can use `findAttribute("name"):
 ```java
-<%= pageContext.findAttribute("a"); %>
+<%= pageContext.findAttribute("a") %>
 ```
 ## Related
 - [[ ]]
