@@ -8,8 +8,6 @@ date: 2026-11-24
 tags: []
 status: draft
 ---
-# Day 05
-
 ## Key idea (one sentence)
 JSP Standard Actions
 
