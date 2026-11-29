@@ -2,7 +2,7 @@
 author:
   - Pamod Malith
 type: lecture
-course:
+course: WCD2
 topic:
 date: 2026-11-24
 tags: []
@@ -11,7 +11,7 @@ status: draft
 # Day 05
 
 ## Key idea (one sentence)
-JSP Standar Actions
+JSP Standard Actions
 
 ## Main points
 - 
