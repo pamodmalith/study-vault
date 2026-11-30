@@ -1,8 +1,7 @@
 ---
 type: concept
 area:
-date:
-  "{ date }":
+date: {{date}}
 tags: []
 status: draft
 ---
