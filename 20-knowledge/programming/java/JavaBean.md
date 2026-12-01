@@ -1,9 +1,10 @@
 ---
 type: concept
-area:
+area: programming
 date: 2026-11-29
-tags: []
+tags: [java, jsp, wcd2]
 status: draft
+source: "[[10-university/JIAT/WCD2/Day 05|Day 05]]"
 ---
 # JavaBean
 
@@ -20,7 +21,7 @@ Provide a standardized, predictable way to build reusable software components in
 
 ## Small example
 ```java
-package com.User;
+package com.example;
 import java.io.Serializable;
 
 public class User implements Serializable {
@@ -29,7 +30,7 @@ public class User implements Serializable {
     private boolean active;
 
     // 2. Public no-argument constructor
-    public UserBean() {
+    public User() {
     }
 
     // 3. Public getters and setters
@@ -52,9 +53,10 @@ public class User implements Serializable {
 ```
 
 ## Common mistakes / gotchas
-- forget to add no-argument constructor.
-- forgot implements `java.io.Serializable` then it is not a java bean.
-
+- No public no-arg constructor → the page fails at request time when `useBean` tries to create the bean.
+- Class left in the default package (no `package` line) → the JSP can't reference it from `class="..."`.
+- Getter or setter spelled differently from the property → `getProperty`/`setProperty` can't find the property.
+- No `Serializable` → usually still works, but it breaks the bean convention and matters when sessions are saved or copied.
 ## Source
 - [[10-university/JIAT/WCD2/Day 05|Day 05]] - Lecture
 
