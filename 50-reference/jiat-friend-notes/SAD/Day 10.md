@@ -1,7 +1,7 @@
 ---
-parent: 
-previous: "[[Day 09]]"
-next: "[[Day 11]]"
+parent:
+previous: "[[50-reference/jiat-friend-notes/SAD/Day 09]]"
+next: "[[50-reference/jiat-friend-notes/SAD/Day 11]]"
 ---
 > [!lecture]
 > Day 10

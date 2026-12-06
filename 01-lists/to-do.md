@@ -1,0 +1,12 @@
+- [x] zettelkasten note style
+	- [x] claude 
+- [ ] watch 3 lec recs wcd 2
+	- [x] 1
+	- [x] 2
+	- [x] 3
+	- [x] 4
+- [ ] math note
+- [ ] dsa note
+	- [x] 1
+	- [ ] 2
+	- [ ] 3
