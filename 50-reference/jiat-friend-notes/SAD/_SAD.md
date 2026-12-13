@@ -9,6 +9,6 @@
 - [[50-reference/jiat-friend-notes/SAD/Day 09]]
 - [[50-reference/jiat-friend-notes/SAD/Day 10]]
 - [[50-reference/jiat-friend-notes/SAD/Day 11]]
-- [[Day 12]]
-- [[Day 13]]
+- [[50-reference/jiat-friend-notes/SAD/Day 12]]
+- [[50-reference/jiat-friend-notes/SAD/Day 13]]
 - [[Day 14]]

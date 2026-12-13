@@ -11,7 +11,7 @@ tags:
   - wcd2
 status: draft
 ---
-# Day 11 - JSTL Function and SQL Tags
+# Day 11 - JSTL Function
 
 ## Key idea (one sentence)
 
