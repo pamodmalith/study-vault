@@ -1,6 +1,6 @@
 ---
-parent: 
-previous: "[[Day 14]]"
+parent:
+previous: "[[50-reference/jiat-friend-notes/SAD/Day 14]]"
 next:
 ---
 > [!lecture]

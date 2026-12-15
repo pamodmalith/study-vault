@@ -8,7 +8,7 @@ date: 2026-12-13
 tags: []
 status: draft
 ---
-# Day 12 - SQL Tags
+# Day 12 - JSTL SQL Tags
 
 ## Key idea (one sentence)
 

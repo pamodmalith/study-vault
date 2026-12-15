@@ -11,4 +11,4 @@
 - [[50-reference/jiat-friend-notes/SAD/Day 11]]
 - [[50-reference/jiat-friend-notes/SAD/Day 12]]
 - [[50-reference/jiat-friend-notes/SAD/Day 13]]
-- [[Day 14]]
+- [[50-reference/jiat-friend-notes/SAD/Day 14]]
