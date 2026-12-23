@@ -1,7 +1,7 @@
 ---
-parent: 
+parent:
 previous: "[[Day 13]]"
-next: "[[Day 15]]"
+next: "[[50-reference/jiat-friend-notes/SAD/Day 15]]"
 ---
 > [!lecture]
 > Day 14
