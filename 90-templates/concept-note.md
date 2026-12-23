@@ -4,6 +4,7 @@ area:
 date: {{date}}
 tags: []
 status: draft
+source:
 ---
 # {{title}}
 
@@ -24,8 +25,12 @@ status: draft
 ## Common mistakes / gotchas
 - 
 
+## Exam questions (answer from memory, then check)
+- Question 1
+  - Answer: TODO
+
 ## Source
 - 
 
 ## Related
-- [[ ]]
+- [[ ]] - why they are related (one short reason)
